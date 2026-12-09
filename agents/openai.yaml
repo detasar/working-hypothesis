@@ -1,0 +1,4 @@
+interface:
+  display_name: "Working Hypothesis"
+  short_description: "Investigate, test and revise a scientific explanation"
+  default_prompt: "Use $working-hypothesis to investigate my research question, test a rival explanation with the available evidence, and carry the result into the next round."
